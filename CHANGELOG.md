@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 2.5.0 - 2026-11-30
+
 ### Added
 
 * Compatibility with Lizmap Web Client 3.10

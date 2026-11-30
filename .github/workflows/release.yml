@@ -26,12 +26,3 @@ jobs:
         with:
           body: ${{ steps.changelog.outputs.markdown }}
           token: ${{ secrets.BOT_HUB_TOKEN }}
-
-      - name: Tweet
-        uses: mugi111/tweet-trigger-release@v1.2
-        with:
-          consumer_key: ${{ secrets.TWITTER_CONSUMER_KEY }}
-          consumer_secret: ${{ secrets.TWITTER_CONSUMER_SECRET }}
-          access_token_key: ${{ secrets.TWITTER_ACCESS_TOKEN_KEY }}
-          access_token_secret: ${{ secrets.TWITTER_ACCESS_TOKEN_SECRET }}
-          tweet_body: "New version of the #MapBuilder module ${{ env.RELEASE_VERSION }} for @LizmapForQgis 🗺 https://github.com/3liz/lizmap-mapbuilder-module/releases"
