@@ -21,6 +21,10 @@ class list_mapcontextZone extends jZone
         $usr_login = $juser->login;
         $loggedUser = false;
 
+        // No user mapcontexts by default, for anonymous users
+        $this->_tpl->assign('mcOwnList', array());
+        $this->_tpl->assign('mcOwnCount', 0);
+
         // Get user mapcontexts
         if ($usr_login) {
             $loggedUser = true;

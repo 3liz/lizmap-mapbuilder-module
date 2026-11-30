@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+### Added
+
+* Compatibility with Lizmap Web Client 3.10
+
+### Fixed
+
+* Google tag (Analytics) support, as in Lizmap Web Client
+* PHP warnings for anonymous users
+
 ## 2.4.6 - 2026-11-19
 
 ### Fixed

@@ -10,7 +10,8 @@ You can have a look at our [map builder demo](https://demo.lizmap.com/mapbuilder
 * Local Urbanism Plan project
 * Combine these two projects into a single one using the Map Builder
 
-* MapBuilder 2.2.x is compatible with Lizmap Web Client 3.8
+* MapBuilder 2.4.7 and higher is compatible with Lizmap Web Client 3.8 to 3.10
+* MapBuilder 2.2.x to 2.4.6 is compatible with Lizmap Web Client 3.8 and 3.9
 * MapBuilder 2.1.x is compatible with Lizmap Web Client 3.6
 * MapBuilder 2.0.x is compatible with Lizmap Web Client 3.4, 3.5
 * MapBuilder 1.1.x is compatible with Lizmap Web Client 3.3 and 3.2

@@ -189,9 +189,14 @@ class defaultCtrl extends jController
         $rep->body->assign('user', jAuth::getUserSession());
         $rep->body->assign('allowUserAccountRequests', $services->allowUserAccountRequests);
 
-        // Add Google Analytics ID
-        if ($services->googleAnalyticsID != '' && preg_match('/^UA-\d+-\d+$/', $services->googleAnalyticsID) == 1) {
-            $rep->body->assign('googleAnalyticsID', $services->googleAnalyticsID);
+        // Go back to the map builder after login
+        $rep->body->assign('auth_url_return', jUrl::get('mapBuilder~default:index'));
+
+        // Add the Google tag, like the Lizmap main pages.
+        // The property does not exist in old Lizmap 3.8 versions, which used googleAnalyticsID.
+        $googleTag = $services->googleTag ?? '';
+        if ($googleTag != '' && preg_match('/^G-\w+$/', $googleTag) == 1) {
+            $rep->body->assign('googleTag', $googleTag);
         }
 
         $rep->bodyTpl = 'mapBuilder~main';
